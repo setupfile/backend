@@ -1,0 +1,15 @@
+{
+  "name": "drain2-backend",
+  "version": "1.0.0",
+  "description": "Receives base64 data and sends to Discord webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
